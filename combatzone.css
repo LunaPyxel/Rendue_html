@@ -1,0 +1,76 @@
+body {
+    background-image: url(Images/Backgroundtextur.webp);
+    background-repeat: repeat;
+    width: 100vws;
+}
+.img-style {
+    height: 250px;
+    width: 250px;
+    border-radius: 9999px;
+    border-style: double;
+    padding: 0.5vw;
+    border-color: white;
+}
+.Div_01 {
+    display:flex;
+        flex-direction: row;
+        justify-content: space-between;
+}
+p {
+    color: white;
+    background-color: rgb(42, 41, 41);
+    border-color: white;
+    height: 50px;
+    width: 300px;
+    font-size: xx-large;
+    display: flex;
+        justify-content: center;
+        align-items: center;
+}
+.button_starting {
+    color: white;
+    background-color: rgb(52, 187, 37);
+    border-color: white;
+    height: 50px;
+    width: 300px;
+    font-size: xx-large;
+    display: flex;
+        justify-content: center;
+        align-items: center;
+}
+
+#stats_zone {
+    display: none;
+}
+
+.zoneofthebutton {
+    display: flex;
+        justify-content: center;
+        align-items: center;
+}
+
+#fightzone_buttons {
+    background-color: rgb(59, 58, 58);
+}
+
+.statsvisuals {
+    padding: 35px;
+    display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+}
+
+.stats {
+    gap: 40px;
+    display: flex;
+        justify-content: center;
+        align-items: center;
+}
+
+.oswald_uniquifier {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 16;
+  font-style: normal;
+}

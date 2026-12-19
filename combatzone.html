@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="combatzone.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+
+<script src="combatzone.js"></script>
+<div class="zoneofthebutton">
+    <button onclick="fightzone_tabs();" p class="oswald_uniquifier button_starting" id="fightzone_buttons">Fight zone</button>
+    <button onclick="tabs();" p class="oswald_uniquifier button_starting" id="stat_buttons">Stats</button>
+</div>
+
+<div id="Combat_zone" >
+    <div class="Div_01">
+        <img class="img-style" id="Image1" src= "Images/ScaryLocust.webp" alt="Sun Man">
+        <button onclick="images_randoms();" p class="oswald_uniquifier button_starting" id="Refreshimages">Random Images</button>
+        <img class="img-style" id="Image2" src= "Images/Boiledonebutton.webp" alt="Chair">
+    </div>
+    <div class="Div_01">
+                <p class="oswald_uniquifier">THE LOCUST</p>
+                <button onclick="combat();" p class="oswald_uniquifier button_starting" id="startfight_button">START FIGHT</button>
+                <p class="oswald_uniquifier">THE BOILED ONE</p>
+    </div>
+    <div class="Div_01">
+                <p class="oswald_uniquifier" id="Locust_hp">HP:</p>
+                <p class="oswald_uniquifier" id="Annonces">ANNONCES</p>
+                <p class="oswald_uniquifier" id="BoiledOne_hp">HP:</p>
+    </div>
+            <div class="texts">
+    <h3 class="oswald_uniquifier"> Fight zone? </h3>
+    <p class="oswald_uniquifier">make the monsters fight for the win !</p>
+    </div>
+</div>
+
+<div id="stats_zone" >
+    <div class="statsvisuals">
+        <img class="img-style" src= "Images/ScaryLocust.webp" alt="Sun Man">
+        <img class="img-style" src= "Images/BoiledOneImage_01.webp" alt="Chair">
+    </div>
+    <div class="stats">
+                <p class="oswald_uniquifier">THE LOCUST</p>
+                <p class="oswald_uniquifier">THE BOILED ONE</p>
+    </div>
+    <div class="stats">
+                <p class="oswald_uniquifier" id="Locust_hp">
+                    Name: THE LOCUST
+                    HP:150
+                    damage: 25
+                    speed: 0.3
+                </p>
+                <p class="oswald_uniquifier" id="BoiledOne_hp">
+                    Name: Boiled One
+                    HP:125
+                    damage: 45
+                    speed: 0.1
+                </p>
+</div>
